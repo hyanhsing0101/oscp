@@ -1,0 +1,35 @@
+Bit map file header:
+FileHeader contents.  File size: 128.  File blocks:
+2 
+File contents:
+\ff\7\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0
+Directory file header:
+FileHeader contents.  File size: 200.  File blocks:
+3 4 
+File contents:
+\1\0\0\0\5\0\0\0big\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0
+\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0
+Bitmap set:
+0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 
+Directory contents:
+Name: big, Sector: 5
+FileHeader contents.  File size: 608.  File modification time: Sun Sep 13 12:26:40 2020.  File blocks:
+6 7 8 9 10 
+File contents:
+{big big big big big big big big big}\a{big big big big big big big big big}\a{big big big big big big big big big}\a{big big big b
+ig big big big big big}\a{big big big big big big big big big}\a{big big big big big big big big big}\a{big big big big big big big
+ big big}\a{big big big big big big big big big}\a{big big big big big big big big big}\a{big big big big big big big big big}\a{big
+ big big big big big big big big}\a{big big big big big big big big big}\a{big big big big big big big big big}\a{big big big big b
+ig big big big big}\a{big big big big big big big big big}\a{big big big big big big big big big}\a
+
+No threads ready or runnable, and no pending interrupts.
+Assuming the program completed.
+Machine halting!
+
+Ticks: total 8490, idle 8000, system 490, user 0
+Disk I/O: reads 16, writes 0
+Console I/O: reads 0, writes 0
+Paging: faults 0
+Network I/O: packets received 0, sent 0
+
+Cleaning up...

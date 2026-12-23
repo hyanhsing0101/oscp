@@ -1,0 +1,12 @@
+NAppend: should be different files
+No threads ready or runnable, and no pending interrupts.
+Assuming the program completed.
+Machine halting!
+
+Ticks: total 1070, idle 1000, system 70, user 0
+Disk I/O: reads 2, writes 0
+Console I/O: reads 0, writes 0
+Paging: faults 0
+Network I/O: packets received 0, sent 0
+
+Cleaning up...

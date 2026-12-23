@@ -1,0 +1,11 @@
+No threads ready or runnable, and no pending interrupts.
+Assuming the program completed.
+Machine halting!
+
+Ticks: total 7115020, idle 7089210, system 25810, user 0
+Disk I/O: reads 417, writes 443
+Console I/O: reads 0, writes 0
+Paging: faults 0
+Network I/O: packets received 0, sent 0
+
+Cleaning up...

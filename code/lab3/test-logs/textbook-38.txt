@@ -1,0 +1,44 @@
+[Lab3] threads=10 barrier=textbook delay=ticks ticks=1000 timer=random
+Thread 3 rendezvous
+[trace] thread=3 tick=7330
+Thread 9 rendezvous
+[trace] thread=9 tick=8800
+Thread 4 rendezvous
+[trace] thread=4 tick=9260
+Thread 7 rendezvous
+[trace] thread=7 tick=9500
+Thread 0 rendezvous
+[trace] thread=0 tick=10510
+Thread 1 rendezvous
+[trace] thread=1 tick=10670
+Thread 5 rendezvous
+[trace] thread=5 tick=10860
+Thread 8 rendezvous
+[trace] thread=8 tick=11200
+Thread 2 rendezvous
+[trace] thread=2 tick=11290
+Thread 6 rendezvous
+[trace] thread=6 tick=11380
+Thread 6 is the last
+Thread 6 critical point
+Thread 9 critical point
+Thread 3 critical point
+Thread 4 critical point
+Thread 7 critical point
+Thread 8 critical point
+Thread 1 critical point
+Thread 0 critical point
+Thread 2 critical point
+Thread 5 critical point
+[barrier] arrivals=10 passed=10 last=1
+No threads ready or runnable, and no pending interrupts.
+Assuming the program completed.
+Machine halting!
+
+Ticks: total 11667, idle 47, system 11620, user 0
+Disk I/O: reads 0, writes 0
+Console I/O: reads 0, writes 0
+Paging: faults 0
+Network I/O: packets received 0, sent 0
+
+Cleaning up...

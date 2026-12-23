@@ -1,0 +1,219 @@
+{
+  "status": "PASS",
+  "runner": [
+    "native"
+  ],
+  "checks": [
+    "copy_preserves_source_time_and_D_only_shows_regular_file_time",
+    "append_extends_length_and_allocates_sectors",
+    "overwrite_keeps_tail_and_saves_time_without_length_change",
+    "new_append_preserves_source_time_existing_append_updates_time",
+    "read_only_close_and_rejected_self_append_do_not_write_headers",
+    "unaligned_append_preserves_old_sector_bytes",
+    "direct_block_limit_rejects_without_leaks_or_corruption",
+    "insufficient_free_sectors_leaves_file_and_bitmap_unchanged",
+    "remove_reclaims_all_data_sectors_and_header",
+    "course_performance_test_and_random_timer_run"
+  ],
+  "process_runs": 23,
+  "max_file_bytes": 3840,
+  "commands": [
+    {
+      "label": "format",
+      "args": [
+        "-f"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "copy",
+      "args": [
+        "-cp",
+        "big.in",
+        "big"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "copy-dump",
+      "args": [
+        "-D"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "append",
+      "args": [
+        "-ap",
+        "small.in",
+        "big"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "copy-hundred",
+      "args": [
+        "-cp",
+        "hundred.in",
+        "hundred"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "overwrite-middle",
+      "args": [
+        "-hap",
+        "ten.in",
+        "hundred"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "append-new",
+      "args": [
+        "-ap",
+        "small.in",
+        "small"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "nachos-copy",
+      "args": [
+        "-nap",
+        "small",
+        "small2"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "nachos-append",
+      "args": [
+        "-nap",
+        "small",
+        "small2"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "read-only",
+      "args": [
+        "-p",
+        "small2"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "final-dump",
+      "args": [
+        "-D"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "self-append",
+      "args": [
+        "-nap",
+        "small2",
+        "small2"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "edge-copy",
+      "args": [
+        "-cp",
+        "edge.in",
+        "edge"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "edge-append",
+      "args": [
+        "-ap",
+        "two.in",
+        "edge"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "limit-copy",
+      "args": [
+        "-cp",
+        "limit.in",
+        "limit"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "limit-reject",
+      "args": [
+        "-ap",
+        "one.in",
+        "limit"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "oversize-create",
+      "args": [
+        "-cp",
+        "large.in",
+        "large"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "fullsec-copy",
+      "args": [
+        "-cp",
+        "fullsec.in",
+        "fullsec"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "disk-full",
+      "args": [
+        "-ap",
+        "one.in",
+        "fullsec"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "remove",
+      "args": [
+        "-r",
+        "limit"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "reuse",
+      "args": [
+        "-cp",
+        "limit.in",
+        "limit"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "performance",
+      "args": [
+        "-t"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "random-timer",
+      "args": [
+        "-rs",
+        "7",
+        "-D"
+      ],
+      "exit": 0
+    }
+  ]
+}

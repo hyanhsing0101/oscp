@@ -1,0 +1,16 @@
+Disk size: 1024 sectors, 131072 bytes.
+Used: 5 sectors, 640 bytes.
+Free: 1019 sectors, 130432 bytes.
+0 bytes in 0 files, occupy 0 bytes(0 sectors).
+0 bytes of internal fragmentation in 0 sectors.
+No threads ready or runnable, and no pending interrupts.
+Assuming the program completed.
+Machine halting!
+
+Ticks: total 2660, idle 2500, system 160, user 0
+Disk I/O: reads 5, writes 0
+Console I/O: reads 0, writes 0
+Paging: faults 0
+Network I/O: packets received 0, sent 0
+
+Cleaning up...

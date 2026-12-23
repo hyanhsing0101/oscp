@@ -1,0 +1,426 @@
+{
+  "status": "PASS",
+  "runner": [
+    "native"
+  ],
+  "checks": [
+    "course_example_DI_matches_all_reference_totals",
+    "copy_preserves_source_time_and_D_only_shows_regular_file_time",
+    "append_extends_length_and_allocates_sectors",
+    "overwrite_keeps_tail_and_saves_time_without_length_change",
+    "new_append_preserves_source_time_existing_append_updates_time",
+    "read_only_close_and_rejected_self_append_do_not_write_headers",
+    "unaligned_append_preserves_old_sector_bytes",
+    "dynamic_index_at_3713_and_capacity_check_includes_index_block",
+    "7808_byte_limit_rejects_without_leaks_or_corruption",
+    "insufficient_free_sectors_leaves_file_and_bitmap_unchanged",
+    "remove_reclaims_all_data_sectors_and_header",
+    "course_performance_test_and_random_timer_run"
+  ],
+  "process_runs": 45,
+  "max_file_bytes": 7808,
+  "course_statistics": [
+    1024,
+    131072,
+    51,
+    6528,
+    973,
+    124544,
+    5092,
+    3,
+    5376,
+    42,
+    284,
+    3
+  ],
+  "final_statistics": [
+    1024,
+    131072,
+    119,
+    15232,
+    905,
+    115840,
+    12766,
+    8,
+    13312,
+    104,
+    546,
+    6
+  ],
+  "commands": [
+    {
+      "label": "course-format",
+      "args": [
+        "-f"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "course-empty",
+      "args": [
+        "-DI"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "course-copy-huge",
+      "args": [
+        "-cp",
+        "huge.in",
+        "huge"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "course-append-huge",
+      "args": [
+        "-ap",
+        "huge.in",
+        "huge"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "course-large-dump",
+      "args": [
+        "-D"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "course-append-small",
+      "args": [
+        "-ap",
+        "small.in",
+        "huge"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "course-copy-small",
+      "args": [
+        "-cp",
+        "small.in",
+        "small"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "course-copy-medium",
+      "args": [
+        "-cp",
+        "medium.in",
+        "medium"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "course-populated",
+      "args": [
+        "-DI"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "course-remove-huge",
+      "args": [
+        "-r",
+        "huge"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "course-remove-small",
+      "args": [
+        "-r",
+        "small"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "course-remove-medium",
+      "args": [
+        "-r",
+        "medium"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "course-reclaimed",
+      "args": [
+        "-DI"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "format",
+      "args": [
+        "-f"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "copy",
+      "args": [
+        "-cp",
+        "big.in",
+        "big"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "copy-dump",
+      "args": [
+        "-D"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "append",
+      "args": [
+        "-ap",
+        "small.in",
+        "big"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "copy-hundred",
+      "args": [
+        "-cp",
+        "hundred.in",
+        "hundred"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "overwrite-middle",
+      "args": [
+        "-hap",
+        "ten.in",
+        "hundred"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "append-new",
+      "args": [
+        "-ap",
+        "small.in",
+        "small"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "nachos-copy",
+      "args": [
+        "-nap",
+        "small",
+        "small2"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "nachos-append",
+      "args": [
+        "-nap",
+        "small",
+        "small2"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "read-only",
+      "args": [
+        "-p",
+        "small2"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "final-dump",
+      "args": [
+        "-D"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "self-append",
+      "args": [
+        "-nap",
+        "small2",
+        "small2"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "edge-copy",
+      "args": [
+        "-cp",
+        "edge.in",
+        "edge"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "edge-append",
+      "args": [
+        "-ap",
+        "two.in",
+        "edge"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "direct-boundary",
+      "args": [
+        "-cp",
+        "direct.in",
+        "direct"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "index-space-reject",
+      "args": [
+        "-ap",
+        "one.in",
+        "direct"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "first-indirect-byte",
+      "args": [
+        "-ap",
+        "one.in",
+        "direct"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "first-indirect-DI",
+      "args": [
+        "-DI"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "same-indirect-sector",
+      "args": [
+        "-ap",
+        "tail.in",
+        "direct"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "second-indirect-sector",
+      "args": [
+        "-ap",
+        "one.in",
+        "direct"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "second-indirect-DI",
+      "args": [
+        "-DI"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "limit-copy",
+      "args": [
+        "-cp",
+        "limit.in",
+        "limit"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "limit-reject",
+      "args": [
+        "-ap",
+        "one.in",
+        "limit"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "oversize-create",
+      "args": [
+        "-cp",
+        "large.in",
+        "large"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "maximum-file-DI",
+      "args": [
+        "-DI"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "fullsec-copy",
+      "args": [
+        "-cp",
+        "fullsec.in",
+        "fullsec"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "disk-full",
+      "args": [
+        "-ap",
+        "one.in",
+        "fullsec"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "remove",
+      "args": [
+        "-r",
+        "limit"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "reuse",
+      "args": [
+        "-cp",
+        "limit.in",
+        "limit"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "performance",
+      "args": [
+        "-t"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "random-timer",
+      "args": [
+        "-rs",
+        "7",
+        "-D"
+      ],
+      "exit": 0
+    },
+    {
+      "label": "final-DI",
+      "args": [
+        "-DI"
+      ],
+      "exit": 0
+    }
+  ]
+}

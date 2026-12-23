@@ -1,0 +1,5 @@
+Usage: ./nachos [-rs seed] [-d flags] [-threads 1..64]
+  [-barrier textbook|fixed] [-delay none|busy|sleep|ticks]
+  [-ticks 1..100000] [-trace]
+Default: 10 threads, fixed barrier, ticks delay 1000.
+sleep delays each worker by one host second.

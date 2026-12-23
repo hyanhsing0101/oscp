@@ -1,0 +1,78 @@
+[Lab3] threads=32 barrier=fixed delay=ticks ticks=1000 timer=random
+Thread 2 rendezvous
+Thread 5 rendezvous
+Thread 1 rendezvous
+Thread 6 rendezvous
+Thread 14 rendezvous
+Thread 17 rendezvous
+Thread 9 rendezvous
+Thread 15 rendezvous
+Thread 19 rendezvous
+Thread 24 rendezvous
+Thread 26 rendezvous
+Thread 0 rendezvous
+Thread 10 rendezvous
+Thread 21 rendezvous
+Thread 28 rendezvous
+Thread 7 rendezvous
+Thread 13 rendezvous
+Thread 16 rendezvous
+Thread 18 rendezvous
+Thread 3 rendezvous
+Thread 8 rendezvous
+Thread 12 rendezvous
+Thread 20 rendezvous
+Thread 25 rendezvous
+Thread 27 rendezvous
+Thread 29 rendezvous
+Thread 4 rendezvous
+Thread 31 rendezvous
+Thread 11 rendezvous
+Thread 22 rendezvous
+Thread 23 rendezvous
+Thread 30 rendezvous
+Thread 1 is the last
+Thread 1 critical point
+Thread 2 critical point
+Thread 5 critical point
+Thread 6 critical point
+Thread 9 critical point
+Thread 15 critical point
+Thread 24 critical point
+Thread 26 critical point
+Thread 19 critical point
+Thread 28 critical point
+Thread 13 critical point
+Thread 7 critical point
+Thread 20 critical point
+Thread 31 critical point
+Thread 16 critical point
+Thread 21 critical point
+Thread 18 critical point
+Thread 0 critical point
+Thread 17 critical point
+Thread 8 critical point
+Thread 12 critical point
+Thread 30 critical point
+Thread 10 critical point
+Thread 25 critical point
+Thread 29 critical point
+Thread 27 critical point
+Thread 22 critical point
+Thread 4 critical point
+Thread 23 critical point
+Thread 3 critical point
+Thread 14 critical point
+Thread 11 critical point
+[barrier] arrivals=32 passed=32 last=1
+No threads ready or runnable, and no pending interrupts.
+Assuming the program completed.
+Machine halting!
+
+Ticks: total 37453, idle 13, system 37440, user 0
+Disk I/O: reads 0, writes 0
+Console I/O: reads 0, writes 0
+Paging: faults 0
+Network I/O: packets received 0, sent 0
+
+Cleaning up...

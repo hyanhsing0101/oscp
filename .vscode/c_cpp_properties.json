@@ -1,0 +1,77 @@
+{
+  "configurations": [
+    {
+      "name": "Nachos Lab5",
+      "includePath": [
+        "${workspaceFolder}/code/lab5",
+        "${workspaceFolder}/code/threads",
+        "${workspaceFolder}/code/machine",
+        "${workspaceFolder}/code/userprog",
+        "${workspaceFolder}/code/filesys"
+      ],
+      "defines": [
+        "THREADS",
+        "FILESYS_NEEDED",
+        "FILESYS",
+        "HOST_i386",
+        "HOST_LINUX",
+        "CHANGED"
+      ],
+      "cStandard": "c17",
+      "cppStandard": "gnu++17"
+    },
+    {
+      "name": "Nachos Lab4",
+      "includePath": [
+        "${workspaceFolder}/code/lab4",
+        "${workspaceFolder}/code/threads",
+        "${workspaceFolder}/code/machine",
+        "${workspaceFolder}/code/userprog",
+        "${workspaceFolder}/code/filesys"
+      ],
+      "defines": [
+        "THREADS",
+        "FILESYS_NEEDED",
+        "FILESYS",
+        "HOST_i386",
+        "HOST_LINUX",
+        "CHANGED"
+      ],
+      "cStandard": "c17",
+      "cppStandard": "gnu++17"
+    },
+    {
+      "name": "Nachos Lab3",
+      "includePath": [
+        "${workspaceFolder}/code/lab3",
+        "${workspaceFolder}/code/threads",
+        "${workspaceFolder}/code/machine"
+      ],
+      "defines": [
+        "THREADS",
+        "HOST_i386",
+        "HOST_LINUX",
+        "CHANGED"
+      ],
+      "cStandard": "c17",
+      "cppStandard": "gnu++17"
+    },
+    {
+      "name": "Nachos Lab2",
+      "includePath": [
+        "${workspaceFolder}/code/lab2",
+        "${workspaceFolder}/code/threads",
+        "${workspaceFolder}/code/machine"
+      ],
+      "defines": [
+        "THREADS",
+        "HOST_i386",
+        "HOST_LINUX",
+        "CHANGED"
+      ],
+      "cStandard": "c17",
+      "cppStandard": "gnu++17"
+    }
+  ],
+  "version": 4
+}

@@ -1,0 +1,23 @@
+[Lab3] threads=3 barrier=fixed delay=sleep ticks=1000 timer=random
+Thread 0 rendezvous
+[trace] thread=0 tick=50
+Thread 2 rendezvous
+[trace] thread=2 tick=90
+Thread 1 rendezvous
+[trace] thread=1 tick=120
+Thread 1 is the last
+Thread 1 critical point
+Thread 0 critical point
+Thread 2 critical point
+[barrier] arrivals=3 passed=3 last=1
+No threads ready or runnable, and no pending interrupts.
+Assuming the program completed.
+Machine halting!
+
+Ticks: total 280, idle 60, system 220, user 0
+Disk I/O: reads 0, writes 0
+Console I/O: reads 0, writes 0
+Paging: faults 0
+Network I/O: packets received 0, sent 0
+
+Cleaning up...
